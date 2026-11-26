@@ -1,0 +1,44 @@
+{
+  "consultado_em": "2026-10-20",
+  "sources": [
+    {
+      "source": "https://github.com/greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "paths": [
+        "skills/gsap-core",
+        "skills/gsap-frameworks",
+        "skills/gsap-performance",
+        "skills/gsap-plugins",
+        "skills/gsap-react",
+        "skills/gsap-scrolltrigger",
+        "skills/gsap-timeline",
+        "skills/gsap-utils"
+      ]
+    },
+    {
+      "source": "https://github.com/referodesign/refero_skill",
+      "commit": "2382e518f90096df607196b9a635da2d1bc142f9",
+      "paths": [
+        "skills/refero-design"
+      ]
+    },
+    {
+      "source": "https://github.com/vercel-labs/agent-skills",
+      "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "paths": [
+        "skills/react-best-practices",
+        "skills/web-design-guidelines",
+        "skills/writing-guidelines"
+      ]
+    },
+    {
+      "source": "https://github.com/pbakaus/impeccable",
+      "commit": "dad8dbb3aac21ad1fa236c110315ef4abece23e8",
+      "version": "4.7.0",
+      "paths": [
+        "plugins/impeccable"
+      ],
+      "note": "Plugin oficial para Claude, arquivado para ensaio; nao atualiza a instalacao local 4.6.0."
+    }
+  ]
+}

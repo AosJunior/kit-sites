@@ -1,0 +1,20 @@
+{
+  "name": "kit-sites",
+  "version": "1.2.0",
+  "description": "Kit de skills do minicurso de sites com IA. Na pasta do site: npx -y github:AosJunior/kit-sites",
+  "bin": {
+    "kit-sites": "bin/instalar.mjs"
+  },
+  "type": "module",
+  "files": [
+    "bin",
+    "skills",
+    "agents",
+    "licencas",
+    "fontes.lock.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN licencas"
+}
